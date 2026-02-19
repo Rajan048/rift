@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Project Specific
+backend/temp_repos/
+backend/results/
+backend/sandbox/temp_repos/
+.idea/
+.vscode/
+
+# Logs
+*.log

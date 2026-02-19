@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project Specific
+temp_repos/
+results/
+sandbox/temp_repos/
+sandbox/results.json
+.vscode/
+
+# Logs
+*.log
